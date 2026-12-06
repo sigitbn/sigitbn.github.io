@@ -1,0 +1,121 @@
+---
+permalink: /jadwal-sholat/privasi/
+---
+<!DOCTYPE html>
+<!-- Tayang di https://www.sigit.dev/jadwal-sholat/privasi/ (repo sigitbn/sigitbn.github.io, file jadwal-sholat/privasi.html dengan front matter permalink). Perbarui tanggal bila isi berubah. -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi Jadwal Sholat &amp; Kiblat</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+         max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; color: #1d2a24; background: #fbfaf6; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .tanggal { color: #5b6b63; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #d6dcd8; padding: .5rem; text-align: left; vertical-align: top; }
+  th { background: #eef2ef; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5ece8; background: #121815; }
+    th { background: #1e2723; } th, td { border-color: #33403a; } .tanggal { color: #9fb0a7; }
+  }
+</style>
+</head>
+<body>
+<h1>Kebijakan Privasi Jadwal Sholat &amp; Kiblat</h1>
+<p class="tanggal">Berlaku sejak 5 Desember 2026</p>
+
+<p>Jadwal Sholat &amp; Kiblat ("aplikasi") adalah aplikasi jadwal sholat untuk Android yang dibuat oleh Sigit, developer
+perorangan. Aplikasi ini bukan aplikasi resmi Kementerian Agama RI. Halaman ini menjelaskan data apa yang
+diproses aplikasi, untuk apa, dan pilihan yang Anda miliki.</p>
+
+<h2>Ringkasnya</h2>
+<ul>
+  <li>Jadwal sholat, tanggal Hijriah, arah kiblat, dan jadwal imsakiyah dihitung langsung di HP Anda,
+      tanpa server.</li>
+  <li>Tidak ada akun atau login. Kami tidak meminta nama, email, atau nomor telepon.</li>
+  <li>Lokasi hanya dipakai di HP untuk memilih kabupaten/kota terdekat, dan tidak dikirim oleh aplikasi.</li>
+  <li>Checklist ibadah dan setelan hanya tersimpan di HP Anda.</li>
+  <li>Aplikasi memakai layanan Google Firebase untuk statistik penggunaan anonim, laporan crash, dan
+      pengaturan jarak jauh.</li>
+  <li>Aplikasi menampilkan iklan banner dari Google AdMob, yang memakai ID iklan perangkat Anda.</li>
+</ul>
+
+<h2>Lokasi</h2>
+<p>Bila Anda menekan "Gunakan lokasi saya", aplikasi meminta izin <strong>lokasi perkiraan</strong>
+(bukan lokasi akurat) dan hanya saat aplikasi sedang dibuka. Lokasi itu dipakai di HP untuk mencari
+kabupaten/kota terdekat dari daftar yang sudah ada di aplikasi. Yang disimpan hanya pilihan kabupaten/kota,
+bukan koordinat Anda. Aplikasi tidak pernah mengakses lokasi di latar belakang. Anda juga bisa memilih
+kabupaten/kota secara manual tanpa memberi izin lokasi.</p>
+
+<h2>Data yang tersimpan di HP Anda</h2>
+<p>Pilihan lokasi, setelan notifikasi, tema, dan catatan checklist ibadah (termasuk streak) disimpan di
+penyimpanan aplikasi di HP. Data ini tidak dikirim ke developer. Bila Cadangan Android/Google di HP Anda
+aktif, data ini dapat ikut dicadangkan ke akun Google Anda oleh sistem Android, sesuai setelan HP Anda.
+Menghapus aplikasi atau datanya akan menghapus data tersebut dari HP.</p>
+
+<h2>Data yang dikirim ke layanan pihak ketiga (Google Firebase)</h2>
+<table>
+  <tr><th>Layanan</th><th>Data</th><th>Tujuan</th></tr>
+  <tr><td>Firebase Analytics</td>
+      <td>ID instans aplikasi, layar yang dibuka dan lama sesi, model dan versi Android HP, negara/kota
+          perkiraan yang diturunkan dari alamat IP</td>
+      <td>Memahami fitur yang dipakai agar aplikasi bisa diperbaiki</td></tr>
+  <tr><td>Firebase Crashlytics</td>
+      <td>Laporan crash (jejak error, kondisi aplikasi saat crash), info perangkat, ID instalasi</td>
+      <td>Menemukan dan memperbaiki error</td></tr>
+  <tr><td>Firebase Remote Config</td>
+      <td>ID instalasi Firebase, kode negara dan bahasa, zona waktu, versi Android dan aplikasi</td>
+      <td>Mengatur nilai seperti koreksi tanggal Hijriah tanpa memperbarui aplikasi</td></tr>
+</table>
+<p>Data ini tidak berisi nama, email, isi checklist, maupun lokasi akurat Anda. Data dikirim terenkripsi
+(HTTPS) dan diproses Google sebagai penyedia layanan untuk developer, sesuai
+<a href="https://firebase.google.com/support/privacy">kebijakan privasi Firebase</a> dan
+<a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>. Data Analytics disimpan paling
+lama 2 bulan. Firebase Analytics di aplikasi ini tidak memakai ID iklan.</p>
+
+<h2>Iklan (Google AdMob)</h2>
+<p>Aplikasi ini gratis dan dibiayai iklan banner di bagian bawah layar utama. Iklan disediakan oleh
+Google AdMob. Untuk menampilkan dan mengukur iklan serta mencegah penipuan iklan, SDK AdMob di HP Anda
+mengumpulkan dan mengirim ke Google: alamat IP (untuk memperkirakan lokasi umum), ID iklan Android dan
+app set ID, interaksi dengan aplikasi dan iklan (misalnya peluncuran aplikasi, ketukan, tayangan iklan),
+serta informasi diagnostik dan performa. Aplikasi ini <strong>tidak</strong> memberikan lokasi dari
+fitur "Gunakan lokasi saya" kepada AdMob. Konten iklan dibatasi untuk kategori yang pantas
+(rating maksimal PG), dan kategori sensitif diblokir.</p>
+<p>Google dapat memakai data ini untuk menayangkan iklan yang dipersonalisasi sesuai
+<a href="https://policies.google.com/technologies/ads">cara Google menggunakan informasi untuk iklan</a>.
+Anda dapat mereset atau menghapus ID iklan, atau memilih tidak menerima iklan yang dipersonalisasi, lewat
+Setelan Android &gt; Google &gt; Iklan (nama menu bisa berbeda di tiap HP).</p>
+
+<h2>Izin yang diminta</h2>
+<ul>
+  <li><strong>Lokasi perkiraan</strong>: memilih kabupaten/kota terdekat (opsional).</li>
+  <li><strong>Notifikasi</strong>: pemberitahuan waktu sholat, pengingat, dan pengingat puasa sunnah.</li>
+  <li><strong>Alarm &amp; pengingat</strong>: agar notifikasi dan adzan tepat waktu.</li>
+  <li><strong>Berjalan saat HP dinyalakan</strong>: memasang ulang jadwal notifikasi setelah HP restart.</li>
+  <li><strong>Layanan latar depan (pemutaran media)</strong>: memutar bunyi alarm saat masuk waktu sholat
+      yang Anda atur ke mode Alarm.</li>
+  <li><strong>Internet</strong>: untuk iklan dan layanan Firebase di atas. Jadwal tetap berjalan tanpa internet.</li>
+  <li><strong>ID iklan</strong>: dipakai SDK Google AdMob untuk iklan.</li>
+</ul>
+
+<h2>Anak-anak</h2>
+<p>Aplikasi ini ditujukan untuk umum dan tidak secara khusus ditujukan untuk anak di bawah 13 tahun.
+Aplikasi tidak dengan sengaja mengumpulkan informasi pribadi anak.</p>
+
+<h2>Hak dan pilihan Anda</h2>
+<p>Anda dapat mencabut izin lokasi atau notifikasi kapan saja di Setelan Android, serta menghapus data
+aplikasi lewat Setelan Android &gt; Aplikasi. Untuk meminta penghapusan data Analytics/Crashlytics yang
+terkait dengan instalasi Anda, atau untuk pertanyaan apa pun tentang privasi, hubungi email di bawah.</p>
+
+<h2>Perubahan kebijakan</h2>
+<p>Kebijakan ini dapat diperbarui, misalnya bila aplikasi menambahkan jenis iklan atau pembelian dalam aplikasi. Perubahan akan diumumkan di
+halaman ini dengan tanggal berlaku yang baru, dan perubahan penting juga dicatat di catatan rilis aplikasi.</p>
+
+<h2>Kontak</h2>
+<p>Sigit, developer Jadwal Sholat &amp; Kiblat<br>
+Email: <a href="mailto:contact@sigit.dev">contact@sigit.dev</a></p>
+</body>
+</html>
