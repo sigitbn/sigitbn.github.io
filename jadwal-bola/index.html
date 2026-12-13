@@ -59,7 +59,21 @@
 </footer>
 <script>
   (function () {
-    var url = document.getElementById('play').href;
+    var play = document.getElementById('play');
+    // Teruskan utm_* dari link promo ke Google Play sebagai parameter referrer,
+    // supaya Play Console (Akuisisi) dan Firebase (first_open) tahu asal unduhan.
+    // Tanpa utm di URL, asal dicatat sebagai sigit.dev / halaman_unduh.
+    var params = {};
+    location.search.replace(/^\?/, '').split('&').forEach(function (kv) {
+      var m = kv.match(/^(utm_(?:source|medium|campaign|content|term))=([^&]*)$/);
+      if (m) params[m[1]] = decodeURIComponent(m[2].replace(/\+/g, ' ')).slice(0, 60);
+    });
+    if (!params.utm_source) { params.utm_source = 'sigit.dev'; params.utm_medium = params.utm_medium || 'halaman_unduh'; }
+    var ref = Object.keys(params).map(function (k) {
+      return k + '=' + encodeURIComponent(params[k]);
+    }).join('&');
+    play.href = play.href.split('&referrer=')[0] + '&referrer=' + encodeURIComponent(ref);
+    var url = play.href;
     var note = document.getElementById('note');
     var stay = /[?&]tetap\b/.test(location.search);
     if (stay) return;
